@@ -1,6 +1,7 @@
 # LPII-AtividadePratica2i
 
 Aluno: Arthur Luiz Gomes da Silva
+
 Matrícula: 20240037165
 
 # Relatório Breve - Simulação de Pronto-Socorro Hospitalar (Exercício B)
